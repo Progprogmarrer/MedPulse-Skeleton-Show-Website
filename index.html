@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MedPulse</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css?family=DM+Sans:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="shortcut icon" href="Images/fa.png" type="image/x-icon" />
+  </head>
+  <body>
+    <div class="page">
+      <section class="screen signup-screen active" id="signupScreen">
+        <div class="header-container">
+          <img
+            src="Images/Medpulse_Logo.png"
+            class="logo"
+            alt="Medpulse Logo"
+          />
+          <h3>Instantly connect with trusted doctors anytime, anywhere.</h3>
+        </div>
+        <div class="auth-container">
+          <h1>MedPulse Sign Up</h1>
+          <p>Already Registered? <a href="#" id="loginLink">Login</a></p>
+          <form class="form-container">
+            <div class="form-group">
+              <label for="username-field">NAME</label>
+              <input
+                type="text"
+                id="username-field"
+                placeholder="Enter Name"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="signup-email">EMAIL</label>
+              <input
+                type="email"
+                id="signup-email"
+                placeholder="Enter Email"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="signup-password">PASSWORD</label>
+              <input
+                type="password"
+                id="signup-password"
+                placeholder="Enter Password"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="DOB-field">DATE OF BIRTH</label>
+              <input type="date" id="DOB-field" max="2026-04-08" required />
+            </div>
+            <small
+              >Please make sure to remember or write down your password</small
+            >
+            <button class="submit-btn" type="submit">SIGN UP</button>
+          </form>
+        </div>
+      </section>
+      <section class="screen login-screen" id="loginScreen">
+        <div class="header-container">
+          <img
+            src="Images/Medpulse_Logo.png"
+            class="logo"
+            alt="Medpulse Logo"
+          />
+          <h3>Instantly connect with trusted doctors anytime, anywhere.</h3>
+        </div>
+        <div class="auth-container">
+          <h1>Medpulse Login</h1>
+          <p>
+            Sign in to continue, If you dont have an account,
+            <a href="#">Sign up</a>
+          </p>
+          <form class="form-container">
+            <div class="form-group">
+              <label for="login-email">EMAIL</label>
+              <input
+                type="email"
+                id="login-email"
+                placeholder="Enter Email"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="login-password">PASSWORD</label>
+              <input
+                type="password"
+                id="login-password"
+                placeholder="Enter Password"
+                required
+              />
+            </div>
+            <button class="submit-btn" type="submit" id="loginBtn">
+              LOGIN
+            </button>
+          </form>
+        </div>
+      </section>
+      <section class="screen main-screen" id="mainScreen">
+        <div class="navbar">
+          <button class="home-btn">
+            <img src="Images/Medpulse_Logo.png" alt="Home Button" />
+          </button>
+          <div class="nav-center">
+            <button class="nav-btn" id="servicesButton">Services</button>
+            <button class="nav-btn" id="projectsButton">Projects</button>
+            <button class="nav-btn" id="aboutButton">About</button>
+          </div>
+          <i class="fa-solid fa-circle-user"></i>
+        </div>
+        <div class="main-content active">
+          <h1>What should we do today?</h1>
+          <h3>Choose an activity</h3>
+          <div class="activity-cards">
+            <div class="card">
+              <div class="card-header">
+                <div class="header-img">
+                  <img src="Images/appointment.jpg" alt="Appointment" />
+                </div>
+                <h3><i class="fa-solid fa-clipboard-list"></i>Appointments</h3>
+                <p>Set an appointment at your preferred time</p>
+              </div>
+              <div class="card-body">
+                <ul class="feature-list">
+                  <li>
+                    <i class="fa-solid fa-circle small-icon"></i>1 Doctor
+                    Available
+                  </li>
+                  <li><i class="fas fa-check"></i>Scheduled booking</li>
+                  <li><i class="fas fa-check"></i>Flexible Time Slots</li>
+                  <li><i class="fa-solid fa-check"></i>Licensed doctors</li>
+                </ul>
+              </div>
+              <div class="card-footer">
+                <button class="card-btn">Set Appointment</button>
+              </div>
+            </div>
+            <div class="card">
+              <div class="card-header">
+                <div class="header-img">
+                  <img src="Images/doctors.jpeg" alt="Appointment" />
+                </div>
+                <h3><i class="fa-solid fa-user-doctor"></i>Doctors</h3>
+                <p>Find the right specialist for your needs</p>
+              </div>
+              <div class="card-body">
+                <ul class="feature-list">
+                  <li>
+                    <i class="fa-solid fa-circle small-icon"></i>1 Doctor
+                    Available
+                  </li>
+                  <li><i class="fas fa-check"></i>View Doctor Profiles</li>
+                  <li>
+                    <i class="fas fa-check"></i>Choose a Doctor Based on
+                    Prefered Time Slots Time Slots
+                  </li>
+                  <li><i class="fa-solid fa-check"></i>Licensed doctors</li>
+                </ul>
+              </div>
+              <div class="card-footer">
+                <button class="card-btn" id="choose-btn">Choose Doctor</button>
+              </div>
+            </div>
+            <div class="card">
+              <div class="card-header">
+                <div class="header-img">
+                  <img src="Images/oni.jpeg" alt="Appointment" />
+                </div>
+                <h3><i class="fa-solid fa-user-doctor"></i>Daily Checkup</h3>
+                <p>Login for your daily checkup with your preselected doctor</p>
+              </div>
+              <div class="card-body">
+                <ul class="feature-list">
+                  <li>
+                    <i class="fa-solid fa-circle small-icon"></i>Dr. Lea Otaca
+                    Available
+                  </li>
+                  <li><i class="fas fa-check"></i>On time daily</li>
+                  <li><i class="fas fa-check"></i>Organized shedule</li>
+                  <li>
+                    <i class="fa-solid fa-check"></i>Personal doctor of your
+                    choice
+                  </li>
+                </ul>
+              </div>
+              <div class="card-footer">
+                <button class="card-btn">Get Started</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="nav-section services" id="services">
+          <ul>
+            <li>Video Chat Consultations</li>
+            <li>Online Licensed Prescription</li>
+            <li>Auto Translation Features</li>
+          </ul>
+        </div>
+        <div class="nav-section projects" id="projects">
+          <ul>
+            <li>World Wide Availability</li>
+            <li>Lessen Overseas Rate of Medical Professionals</li>
+            <li>Providing Opportunities</li>
+          </ul>
+        </div>
+        <div class="nav-section about" id="about">
+          <ul>
+            <li>We Aim To Address Brain Drain From The Philippines</li>
+            <ul>
+              <li>Co-Founders:</li>
+              <li>Bellen</li>
+              <li>Bonza</li>
+              <li>Bucalen</li>
+              <li>Fulgencio</li>
+              <li>Otacan</li>
+            </ul>
+            <li><br />Website Developer: Bradley Bellen</li>
+          </ul>
+        </div>
+      </section>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
